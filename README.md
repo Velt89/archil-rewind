@@ -13,6 +13,8 @@ Built new for the [Archil Holiday Hackathon](https://archil.com/holiday-hackatho
 
 ## The demo
 
+Watch it (44s, real Archil run): https://youtu.be/81s1ISyNnXs
+
 An agent cleans up a messy billing project in an Archil sandbox:
 dedupes an invoice export, writes the revenue report. Before its
 "remove stale files" step, Rewind checkpoints the workspace. The
