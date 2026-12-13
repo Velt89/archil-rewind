@@ -30,7 +30,7 @@ removed stale files (and, oops, src/)
 TESTS BROKEN
 
 === 5. Rewind ===
-  [rewind] back to 'before-cleanup'; 7 files verified by sha256
+  [rewind] back to 'before-cleanup'; 6 files verified by sha256
 
 === 6. Proof ===
 checkpoint manifest : 70c53b64…
