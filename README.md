@@ -1,5 +1,7 @@
 # Rewind — an undo button for agents
 
+[![CI](https://github.com/Velt89/archil-rewind/actions/workflows/ci.yml/badge.svg)](https://github.com/Velt89/archil-rewind/actions/workflows/ci.yml)
+
 Agents delete the wrong folder. They truncate the config they were
 "just reformatting". They take a wrong turn three steps ago and keep
 building on it. Today the fix is a backup you probably did not take.
@@ -57,7 +59,7 @@ So the agent's workspace lives on a sandbox root disk, and:
 |---|---|
 | `checkpoint(label)` | `sandbox.fork()` then `fork.stop()` — the stopped fork is the restore point; its disk persists, compute stops |
 | agent keeps working | `sandbox.exec(...)` in the live sandbox |
-| `rewind(label)` | fork the stopped checkpoint (cold-boots a fresh copy), delete the wrecked sandbox, verify sha256 manifest |
+| `rewind(label)` | fork the stopped checkpoint (cold-boots a fresh copy), retire the wrecked sandbox for dependency-ordered cleanup, verify sha256 manifest |
 | repeat rewinds | the checkpoint fork is never written to, so it stays pristine |
 
 No tarballs, no workspace-size-dependent copy: forking is Archil's
